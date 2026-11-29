@@ -12,6 +12,12 @@
       "title": "CDNが「キャッシュを近くに置く」以上にわからなかったので、仕組み・利点・AWS/GCPの構成まで調べて整理した",
       "url": "https://qiita.com/Pippichannnn/items/ef11cd8fe8fb5fc8e4a2"
     },
+    "qiita/articles/pubsub-vs-api-learning.md": {
+      "content_hash": "056c6dc3df7218c4ad941817c4e2e4675ee8050de87b833b43741bb7f6bfda26",
+      "id": "fd39704bf9be2dbfaf6b",
+      "title": "Pub/SubとAPIは何が違う？Dataflow経由でBigQueryに流す仕組みから理解する",
+      "url": "https://qiita.com/Pippichannnn/items/fd39704bf9be2dbfaf6b"
+    },
     "qiita/articles/rds-vs-bigquery-learning.md": {
       "content_hash": "130cec3145f6f6c20a3e21208563eacd61e2df8aed58dbd48207b6ba1d4bb35a",
       "id": "15076f94489041887b36",
