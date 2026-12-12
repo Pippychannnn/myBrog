@@ -12,6 +12,12 @@
       "title": "CDNが「キャッシュを近くに置く」以上にわからなかったので、仕組み・利点・AWS/GCPの構成まで調べて整理した",
       "url": "https://qiita.com/Pippichannnn/items/ef11cd8fe8fb5fc8e4a2"
     },
+    "qiita/articles/db-stock-lock-learning.md": {
+      "content_hash": "bf8922c3a1c7e019934a019382232a2db5dae4e738b6cefacc3bc4e6d85b86eb",
+      "id": "c16744beff7b049c6c90",
+      "title": "在庫1個を二重に売らない：DBのロック3方式の違い",
+      "url": "https://qiita.com/Pippichannnn/items/c16744beff7b049c6c90"
+    },
     "qiita/articles/pubsub-vs-api-learning.md": {
       "content_hash": "787a507e963361122f38424659be14a45d75c08f0abf5c6fbb8b0c7615d55c8c",
       "id": "fd39704bf9be2dbfaf6b",
